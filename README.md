@@ -1,49 +1,52 @@
 # 👋 Hey, I'm Dilshan Kumara!
 
-**Full Stack Developer | Mobile & Web Enthusiast | Sri Lanka 🇱🇰**
+**Full-Stack Software Engineer | IoT Integration Specialist | Sri Lanka 🇱🇰**
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C4B4&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Crafting+Seamless+Web+%26+Mobile+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C4B4&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;Architecting+Scalable+Web+%26+Mobile+Ecosystems;Bridging+Software+with+IoT+Hardware" alt="Typing SVG" />
 </div>
 
-Hi! I'm passionate about building **scalable, user-centric web and mobile applications** with clean, efficient code and modern UI/UX. From robust backends to sleek frontends, I love transforming ideas into reality with a focus on performance and design.
-
+Hi! I'm a software engineer passionate about building **scalable, production-grade applications** across web, mobile, and hardware ecosystems. I specialize in real-time systems, IoT integrations, and automated CI/CD pipelines, transforming complex requirements into high-performance digital infrastructure.
 
 ---
 
 ## 🚀 What I Bring to the Table
 
-- **Full-Stack Expertise**: Building end-to-end applications with **Laravel**, **Node.js**, and modern frontend frameworks.  
-- **Mobile Development**: Crafting **cross-platform mobile apps** with **Flutter** for Android and iOS.  
-- **Responsive Web Design**: Creating **pixel-perfect, accessible websites** using HTML, CSS, and JavaScript.  
-- **UI/UX Focus**: Designing intuitive, engaging interfaces for seamless user experiences.  
-- **Lifelong Learner**: Constantly exploring new tools, frameworks, and best practices.
+- **Full-Stack Ecosystems**: Architecting centralized API gateways and microservices with **NestJS**, **Laravel**, and **Next.js**.
+- **IoT & Hardware Integration**: Bridging physical and digital spaces using **ESP32/Arduino**, NFC, GPS telemetry, and POS barcode scanners.
+- **Real-Time & AI Systems**: Building zero-latency communication with **WebSockets (Socket.io)** and integrating **LangChain/pgvector** for RAG AI agents.
+- **Cross-Platform Mobile**: Developing offline-capable, highly responsive mobile apps using **Flutter** and Dart.
+- **DevOps & Cloud Deployment**: Automating CI/CD pipelines via **GitHub Actions** and managing containerized multi-stage **Docker** builds on AWS/GCP.
 
 ---
 
 ## 🛠️ My Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,flutter,dart,nodejs,react,html,css,js,mysql,git,github,vscode,tailwind,firebase" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,dart,php,c,nestjs,nextjs,laravel,nodejs,react,flutter,tailwind,mongodb,postgres,mysql,docker,aws,gcp,firebase,git,github" alt="Tech Stack" />
 </p>
 
 ---
 
 ## 🌟 Featured Projects
 
-Here’s a glimpse of my work. Check out my pinned repositories for code and live demos!
+Here is a glimpse of the enterprise systems and hardware-integrated platforms I've built. 
 
-- **Laravel-Powered CRM**  
-  A secure, scalable backend with a modern admin dashboard for business management.  
-  *Tech: Laravel, MySQL, Tailwind CSS, JavaScript*
+- **Smart Transit System (IoT Ecosystem)**  
+  A 3-application transit ecosystem featuring a **NestJS** WebSocket gateway, a **Next.js** fleet dashboard, and **Flutter** mobile apps. Includes offline-capable NFC/QR tap-to-board ticketing and live GPS telemetry broadcasting.  
+  *Tech: NestJS, Next.js, Flutter, MongoDB, Socket.io, AWS EC2*
 
-- **Flutter E-Commerce App**  
-  A fast, cross-platform mobile app with real-time features and stunning UI.  
-  *Tech: Flutter, Dart, Firebase*
+- **Enterprise School & Library Management System**  
+  A domain-driven modular educational platform automating daily academic operations for 500+ users. Features an AJAX-driven bulk grading engine, smart attendance kiosks, and automated PDF report generation.  
+  *Tech: Laravel 11, MySQL, JavaScript (AJAX), DomPDF, Docker*
 
-- **Portfolio Website**  
-  A responsive, modern portfolio showcasing my work with smooth animations.  
-  *Tech: React, Tailwind CSS, JavaScript*
+- **Full-Stack RAG AI Agent Dashboard**  
+  A high-performance Retrieval-Augmented Generation (RAG) system integrated with an autonomous reasoning agent for dynamic document querying and zero-latency semantic searches.  
+  *Tech: Next.js, NestJS, LangChain, PostgreSQL (pgvector)*
+
+- **Clinic Management System**  
+  A healthcare backend featuring custom RBAC, secure AWS S3 file uploads, and a POS-style hardware barcode scanner integration with real-time duplicate scan prevention.  
+  *Tech: NestJS, Next.js, MongoDB, Socket.io, Docker*
 
 <p align="center">
   <a href="https://github.com/DilshanDK?tab=repositories">
@@ -65,24 +68,15 @@ Here’s a glimpse of my work. Check out my pinned repositories for code and liv
 
 ## 🌐 Connect With Me
 
-I’m always up for collaboration or a chat about tech, coding, or new ideas. Let’s connect!
+I’m always up for collaboration, architecture discussions, or a chat about new tech. Let’s connect!
 
 <p align="center">
   <a href="https://linkedin.com/in/dilshandk" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn"/>
   </a>
-  <a href="mailto:your.email@example.com" target="_blank">
+  <a href="mailto:dilshanhp31@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=flat-square" alt="Email"/>
   </a>
-  <a href="https://twitter.com/DilshanDK" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white&style=flat-square" alt="Twitter"/>
-  </a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DilshanDK&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
-
----
 
 *Thanks for visiting! Let’s create something extraordinary together. ✨*
